@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "comlaude-dns",
+  "access_provider_type": "comlaude-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "comlaude-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.comlaude-dns.name",
+  "description": "ACME DNS-01 via Com Laude."
+}

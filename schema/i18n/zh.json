@@ -1,0 +1,9 @@
+{
+  "plugin.comlaude-dns.name": "Com Laude",
+  "plugin.comlaude-dns.description": "通过 Com Laude 完成 ACME DNS-01 验证。",
+  "plugin.comlaude-dns.access.username": "用户名",
+  "plugin.comlaude-dns.access.password": "密码",
+  "plugin.comlaude-dns.access.apiKey": "API 密钥",
+  "plugin.comlaude-dns.access.groupId": "组 ID",
+  "plugin.comlaude-dns.config.httpTimeout": "HTTP 超时"
+}

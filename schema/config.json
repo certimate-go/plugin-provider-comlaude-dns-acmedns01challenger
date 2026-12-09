@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "comlaude-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.comlaude-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

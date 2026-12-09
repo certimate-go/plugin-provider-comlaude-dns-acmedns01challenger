@@ -1,0 +1,9 @@
+{
+  "plugin.comlaude-dns.name": "Com Laude",
+  "plugin.comlaude-dns.description": "ACME DNS-01 via Com Laude.",
+  "plugin.comlaude-dns.access.username": "Username",
+  "plugin.comlaude-dns.access.password": "Password",
+  "plugin.comlaude-dns.access.apiKey": "API ley",
+  "plugin.comlaude-dns.access.groupId": "Group ID",
+  "plugin.comlaude-dns.config.httpTimeout": "API request timeout in seconds"
+}
